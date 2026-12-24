@@ -44,3 +44,12 @@ main {
 .card h2 {
   font-size: 1rem;
 }
+
+.detail {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.detail img {
+  max-width: 100%;
+}
