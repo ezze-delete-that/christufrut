@@ -1,4 +1,4 @@
-
+import ProductCard from '../components/productcard';
 import { useProducts } from '../context/ProductsContext';
 
 export default function Products() {
@@ -10,11 +10,11 @@ export default function Products() {
   return (
     <>
       <h1>Productos</h1>
-      <ul>
+      <div className="grid">
         {products.map((p) => (
-          <li key={p.id}>{p.title} - US$ {p.price}</li>
+          <ProductCard key={p.id} product={p} />
         ))}
-      </ul>
+      </div>
     </>
   );
 }
