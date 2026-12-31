@@ -73,3 +73,52 @@ main {
 .success {
   color: #2f6b3a;
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+nav {
+  flex-wrap: wrap;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.form {
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+  padding: 0.5rem;
+}
+
+.stat {
+  font-size: 2rem;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  nav {
+    justify-content: center;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form {
+    max-width: 100%;
+  }
+}
