@@ -24,3 +24,10 @@ export async function updateProduct(id, changes) {
   if (!response.ok) throw new Error('No se pudo modificar el producto');
   return response.json();
 }
+export async function deleteProduct(id) {
+  const response = await fetch(`https://dummyjson.com/products/${id}`, {
+    method: 'DELETE',
+  });
+  if (!response.ok) throw new Error('No se pudo eliminar el producto');
+  return response.json();
+}

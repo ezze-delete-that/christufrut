@@ -1,4 +1,4 @@
-import ProductCard from '../components/productcard';
+import ProductCard from '../components/ProductCard';
 import { useProducts } from '../context/ProductsContext';
 import { Link } from 'react-router-dom';
 export default function Products() {
