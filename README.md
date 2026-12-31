@@ -1,16 +1,49 @@
-# React + Vite
+# Christufrut
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web para gestionar los productos y el stock de una verdulería con reparto.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Resumen de productos y stock en la página de inicio.
+- Listado, detalle, alta, edición y eliminación de productos (CRUD).
+- Manejo de estados de carga y errores.
+- Formulario de contacto con validación y envío de correos.
+- Diseño responsive.
 
-## React Compiler
+## Tecnologías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React y JavaScript
+- React Router DOM
+- Vite
+- CSS
+- API [DummyJSON](https://dummyjson.com) (categoría `groceries`)
+- [Web3Forms](https://web3forms.com) para el envío de correos
 
-## Expanding the Oxlint configuration
+## Cómo ejecutarlo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Requiere Node.js 20.19+ o 22.12+.
+
+```bash
+git clone https://github.com/ezze-delete-that/christufrut.git
+cd christufrut
+npm install
+npm run dev
+```
+
+Abrir la dirección que muestra la terminal (normalmente http://localhost:5173).
+
+## Persistencia de datos
+
+DummyJSON simula las altas, ediciones y bajas sin guardarlas en el servidor. La aplicación conserva los cambios en el `localStorage` del navegador.
+
+Para volver a los datos originales, ejecutar `localStorage.removeItem('products')` en la consola del navegador y recargar.
+
+## Estructura
+
+```
+src/
+├── components/   Componentes reutilizables
+├── context/      Estado global de productos
+├── pages/        Páginas de la aplicación
+└── services/     Llamadas a la API
+```
