@@ -22,6 +22,7 @@ export default function ProductDetail() {
       <p>{product.description}</p>
       <p>Precio: US$ {product.price}</p>
       <p>Stock: {product.stock}</p>
+      <Link to={`/productos/${product.id}/editar`}>Editar</Link>
     </article>
   );
 }

@@ -15,3 +15,12 @@ export async function createProduct(product) {
   if (!response.ok) throw new Error('No se pudo crear el producto');
   return response.json();
 }
+export async function updateProduct(id, changes) {
+  const response = await fetch(`https://dummyjson.com/products/${id}`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(changes),
+  });
+  if (!response.ok) throw new Error('No se pudo modificar el producto');
+  return response.json();
+}

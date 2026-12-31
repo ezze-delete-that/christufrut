@@ -5,6 +5,9 @@ import Products from './pages/products';
 import Contact from './pages/Contact';
 import ProductDetail from './pages/ProductDetail';
 import NewProduct from './pages/NewProduct';
+import EditProduct from './pages/EditProduct';
+
+
 export default function App() {
   return (
     <>
@@ -17,6 +20,7 @@ export default function App() {
           <Route path="/contacto" element={<Contact />} />
           <Route path="*" element={<p>Página no encontrada</p>} />
           <Route path="/productos/nuevo" element={<NewProduct />} />
+          <Route path="/productos/:id/editar" element={<EditProduct />} />
         </Routes>
       </main>
     </>
