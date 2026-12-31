@@ -69,3 +69,7 @@ main {
 .error {
   color: #c0392b;
 }
+
+.success {
+  color: #2f6b3a;
+}
